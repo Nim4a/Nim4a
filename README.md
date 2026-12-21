@@ -9,6 +9,7 @@
 
 <a href="https://portfolio.nim.qzz.io/"><img src="https://img.shields.io/badge/Portfolio-2c2c2c?style=flat-square&logo=aboutdotme&logoColor=white" alt="Portfolio"></a>
 <a href="https://github.com/Nim4a/picoSun2/releases/latest"><img src="https://img.shields.io/badge/picoSun2-3b82f6?style=flat-square&logo=windows&logoColor=white" alt="picoSun2 release"></a>
+<a href="https://github.com/Nim4a/NIHUB-Native/releases/latest"><img src="https://img.shields.io/badge/NIHUB%20Native-0f766e?style=flat-square&logo=windows&logoColor=white" alt="NIHUB Native release"></a>
 <a href="https://github.com/Nim4a?tab=repositories"><img src="https://img.shields.io/badge/Repositories-555555?style=flat-square&logo=github&logoColor=white" alt="Repositories"></a>
 
 </div>
@@ -30,6 +31,22 @@
 | **4s** | **0.35s** | **285MB** |
 
 [Repository](https://github.com/Nim4a/picoSun2) · [Download .exe](https://github.com/Nim4a/picoSun2/releases/latest)
+
+---
+
+<a href="https://github.com/Nim4a/NIHUB-Native">
+<img src="https://raw.githubusercontent.com/Nim4a/Nim4a/main/assets/nihub-native.png" alt="NIHUB Native — pure WPF Windows desktop widget host" width="100%">
+</a>
+
+### NIHUB Native
+
+**C# · WPF · .NET 4.x** — pure-native Windows desktop widget host with 26 built-in gadgets (Dual Shamsi/Gregorian Calendar, frosted WaveVolume, FlipClock, system monitor, clipboard history, dock) and a bilingual Persian/English control center. Zero WebView2, zero Electron.
+
+| Built-in widgets | Idle RAM | Installer |
+|:--|:--|:--|
+| **26** | **~50–78MB** | **3.2MB NSIS** |
+
+[Repository](https://github.com/Nim4a/NIHUB-Native) · [Download Setup](https://github.com/Nim4a/NIHUB-Native/releases/latest)
 
 ---
 
